@@ -1,0 +1,11 @@
+{
+    "ticket_id": "1",
+    "subject": "Payment deducted but order failed",
+    "category": "Billing",
+    "urgency": "High",
+    "confidence": 0.95,
+    "reason": "The customer reports that payment was deducted despite the order failing.",
+    "route_to": "Finance & Billing Team",
+    "review_status": "AUTO_ROUTE",
+    "human_review": false
+}

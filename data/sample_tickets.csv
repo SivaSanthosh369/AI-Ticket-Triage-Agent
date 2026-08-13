@@ -1,0 +1,13 @@
+id,subject,body
+1,Payment deducted but order failed,"I paid Rs 2499 but the payment was deducted and my order still shows failed. Please refund my money."
+2,Charged twice for subscription,"My card was charged two times for this month's subscription."
+3,Application crashes when uploading PDF,"Every time I upload a PDF the application closes unexpectedly."
+4,Website is completely unavailable,"Our entire team cannot access the dashboard and the website keeps showing a server error."
+5,Cannot reset my password,"I requested a password reset but the reset link keeps showing an error."
+6,Unknown login detected,"I received an alert saying someone logged into my account from another country. It was not me."
+7,Does the product support dark mode?,"I am considering upgrading and want to know whether the product has a dark mode feature."
+8,Product stopped working,"The device I bought two days ago no longer turns on even after charging it."
+9,Package has not arrived,"My order was supposed to arrive three days ago but tracking has not changed."
+10,Package marked delivered but missing,"The tracking page says delivered but I never received the package."
+11,Need help,"Something is wrong and I have tried several times. Please help me."
+12,Partnership enquiry,"Our company would like to discuss a possible business partnership with your organization."
